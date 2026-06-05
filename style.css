@@ -1,0 +1,24 @@
+body{
+    font-family: Arial, sans-serif;
+}
+
+.box{
+    color:white;
+    text-align:center;
+    padding:50px;
+    border-radius:10px;
+}
+
+.card{
+    border-radius:20px;
+}
+
+footer i{
+    cursor:pointer;
+    transition:0.3s;
+}
+
+footer i:hover{
+    color:#0d6efd;
+    transform:scale(1.2);
+}
